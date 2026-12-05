@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --white: #ffffff;
+
+  --blue-50: #f4f9fd;
+  --blue-100: #eaf4fc;
+  --blue-200: #d5e9f8;
+  --blue-300: #a8d0f0;
+  --blue-400: #83b8e3;
+  --blue-500: #609fd5;
+
+  --ink: #000000;
+  --ink-soft: #1a1a1a;
+
+  --success: #1e8e3e;
+  --danger: #c62828;
+
+  --shadow-soft:
+    0 8px 24px rgba(60, 80, 110, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  --shadow-pressed: inset 0 2px 6px rgba(60, 80, 110, 0.18);
+
+  font-family: "Outfit", sans-serif;
+  color: var(--ink);
+  background: var(--blue-100);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  color: var(--ink);
+  background: var(--blue-100);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: var(--ink);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue-500);
+  outline-offset: 2px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ink);
+  opacity: 0.6;
+}

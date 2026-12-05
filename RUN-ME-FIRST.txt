@@ -1,0 +1,9 @@
+# Start on Windows
+
+1. Clone or extract this repository.
+2. Create `backend\.env` from `backend\.env.example` and set `GEMINI_API_KEY` (optional for fallback mode).
+3. Open PowerShell in the repository root and run:
+
+   powershell -ExecutionPolicy Bypass -File .\Start-ELYSIAN.ps1
+
+The script installs dependencies, seeds demo data, starts the API and frontend, and opens the dashboard. Internet is required for first-time installs and Gemini API use.
